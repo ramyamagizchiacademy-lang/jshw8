@@ -1,0 +1,19 @@
+import java.io.*;
+import jakarta.servlet.*;
+import jakarta.servlet.http.*;
+
+public class Person extends HttpServlet {
+
+  public void doGet(HttpServletRequest req,
+                    HttpServletResponse res)
+                      throws ServletException, IOException {
+
+        res.setContentType("text/html");
+
+        PrintWriter out = res.getWriter();
+
+        out.println("<h1>Hiiiii !!!!</h1>");
+		out.println("<p>Iam RamyaJ</p>");
+        out.println("<p>My First Servlet</p>");
+    }
+}
